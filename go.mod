@@ -3,7 +3,7 @@ module github.com/lucasew/garotafitness
 go 1.27.0
 
 require (
-	github.com/lewtec/lewkit v0.0.0-20261126183604-afe0a0bb5b5b
+	github.com/lewtec/lewkit v0.0.0-20261128145850-e1ad269e278a
 	github.com/stretchr/testify v1.12.1
 	github.com/ulikunitz/xz v0.5.17
 	golang.org/x/sync v0.25.0
