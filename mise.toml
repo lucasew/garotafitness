@@ -4,7 +4,7 @@
 # conda:gxx, conda:clang, conda:emscripten). Do not use host g++, nix shell,
 # or registry clang. WASM guests use conda:emscripten (same pin as gameweb).
 [tools]
-go = "1.27.4"
+go = "1.27.5"
 goreleaser = "2.20.5"
 svu = "3.4.4"
 "conda:make" = "4.4.1"
